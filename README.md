@@ -3,7 +3,7 @@
 Unser gemeinsamer Raidplaner für **WoW Forever**: Aufstellung, Boss-Fortschritt, Taktiken und Buffs an einem Ort.
 Alles, was hier eingetragen wird, sehen alle anderen **sofort**, auch auf dem Handy. Ein Konto braucht man nicht.
 
-👉 **Zum Planer:** https://DEIN-GITHUB-NAME.github.io/raidplaner/
+👉 **Zum Planer:** https://brisingrsstudies.github.io/raidplaner/
 
 ---
 
