@@ -1,0 +1,26 @@
+{
+  "rules": {
+    ".read": true,
+    "raids": {
+      "$raid": {
+        "bosses": {
+          "$i": {
+            ".write": "$i.matches(/^[0-9]{1,2}$/)",
+            ".validate": "newData.isBoolean()"
+          }
+        },
+        "members": {
+          "$i": {
+            ".write": "$i.matches(/^[0-9]{1,2}$/)",
+            ".validate": "newData.hasChildren(['n', 'c', 'r', 't'])",
+            "n": { ".validate": "newData.isString() && newData.val().length <= 40" },
+            "c": { ".validate": "newData.isString() && newData.val().length <= 20" },
+            "r": { ".validate": "newData.isString() && newData.val().length <= 10" },
+            "t": { ".validate": "newData.isString() && newData.val().length <= 60" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    }
+  }
+}
